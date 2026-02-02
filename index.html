@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenilyn Fausto - Resume</title>
+    <style>
+        /* Matte Color Palette */
+        :root {
+            --bg-color: #2c2c2c;       /* Matte Dark Grey */
+            --card-bg: #383838;       /* Slightly lighter matte grey */
+            --accent: #8e9aaf;        /* Muted Blue/Slate */
+            --text: #e0e0e0;          /* Soft White */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--accent);
+            margin-bottom: 5px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        /* Container for the PDF */
+        .resume-container {
+            width: 100%;
+            max-width: 900px;
+            height: 1100px; /* Standard A4 height ratio */
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            overflow: hidden;
+            border: 1px solid #444;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .download-btn {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: var(--accent);
+            color: var(--bg-color);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        .download-btn:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>JENILYN D. FAUSTO</h1>
+        <p>Human Resource Management | Record Support Specialist</p>
+    </div>
+
+    <div class="resume-container">
+        <iframe src="JENILYN_DIAUNA_RESUME.pdf#toolbar=0" type="application/pdf">
+            <p>Your browser does not support PDFs. 
+               <a href="JENILYN_DIAUNA_RESUME.pdf">Download instead.</a>
+            </p>
+        </iframe>
+    </div>
+
+    <a href="JENILYN_DIAUNA_RESUME.pdf" class="download-btn" download>Download Full Resume</a>
+
+</body>
+</html>
